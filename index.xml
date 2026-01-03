@@ -9,6 +9,13 @@
     <lastBuildDate>Fri, 02 Jan 2026 17:37:45 +0200</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>About</title>
+      <link>https://example.org/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://example.org/about/</guid>
+      <description>&lt;p&gt;This is the About page&#xA;Created by Aishwarya Susan Philip, Group FINfu-22&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Cloud Computing Lab</title>
       <link>https://example.org/posts/my-first-post/</link>
       <pubDate>Fri, 02 Jan 2026 17:37:45 +0200</pubDate>
